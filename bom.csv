@@ -1,7 +1,7 @@
 
-Comment,Designator,Footprint,LCSC Part Number
-NT3H2111W0FHKH,U1,TSSOP-8,
-NFC_Antenna_25x4Bmm,AE1,PCB Antenna,
-LED,D1,0603,
-47,R1,0603,
-C,C1,0603,
+Comment,Designator,Footprint,LCSC Part Number,Quantity,Unit Price USD,Total Price USD
+NXP NT3H2111W0FHKH,U1,XQFN-8-1.6x1.6,C710403,1,0.6485,0.6485
+NFC PCB Loop Antenna 13.56MHz,AE1,PCB Copper Loop,N/A,1,Included in PCB,Included in PCB
+Red LED 0603,D1,0603,C51933292,1,0.0028,0.0028
+47 Ohm Resistor 1%,R1,0603,C114623,1,0.0046,0.0046
+220nF X7R 10V Capacitor,C1,0603,C106216,1,0.0140,0.0140
